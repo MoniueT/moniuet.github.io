@@ -135,3 +135,6 @@ th,td{border-color:var(--line)}
 #tool .res,#tool .big{font-family:"Atkinson Hyperlegible",sans-serif;font-weight:700}
 #tool .btn-ghost{border:2px solid var(--ink)!important}
 @media print{:root,:root[data-theme]{--bg:#fff;--bg2:#fff;--card:#fff;--ink:#111;--soft:#444;--line:#ccc}body,.article{background:#fff!important;color:#111!important}}
+/* photo band caption: no box, soft shade behind text */
+.photo-band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(to top,rgba(10,8,14,.78),rgba(10,8,14,0));pointer-events:none}
+.photo-band figcaption{z-index:1;background:none!important;padding:0;margin:0 0 26px 28px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
