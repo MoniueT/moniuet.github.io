@@ -138,3 +138,46 @@ th,td{border-color:var(--line)}
 /* photo band caption: no box, soft shade behind text */
 .photo-band::after{content:"";position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(to top,rgba(10,8,14,.78),rgba(10,8,14,0));pointer-events:none}
 .photo-band figcaption{z-index:1;background:none!important;padding:0;margin:0 0 26px 28px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+/* nav underline in TrinityMate purple */
+.nav a:hover,.nav a[aria-current=page]{text-decoration-color:#9A82C8;text-decoration-thickness:3px}
+/* ---- Purple trial v2: lighter, app fonts (Lora + Nunito) ---- */
+@font-face{font-family:"Lora";font-weight:500;font-display:swap;src:url(fonts/lora-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Lora";font-weight:600;font-display:swap;src:url(fonts/lora-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Lora";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/lora-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Nunito";font-weight:400;font-display:swap;src:url(fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito";font-weight:700;font-display:swap;src:url(fonts/nunito-latin-700-normal.woff2) format("woff2")}
+:root,:root[data-theme]{
+  --bg:#45396B;--bg2:#4E4176;--card:#574A80;--ink:#FFFFFF;--soft:#E3DAF0;--line:#6A5D94;
+  --violet:#EADDFB;--violet-d:#4E4176;--accent:#DCCBF7;--focus:#DCCBF7;
+}
+@media (prefers-color-scheme:light){:root{--bg:#45396B;--bg2:#4E4176;--card:#574A80;--ink:#FFFFFF;--soft:#E3DAF0;--line:#6A5D94}}
+body,.btn,.nav a,input,select,button,#tool .res,#tool .big{font-family:"Nunito",system-ui,sans-serif!important}
+body{font-size:18px}
+h1,h2,h3,.brand,.price-big,.statement h2,.article h1{font-family:"Lora",Georgia,serif!important;font-weight:600;letter-spacing:0!important}
+h1,.hero2-text h1{font-size:clamp(38px,5.4vw,62px);line-height:1.12}
+.article h1{font-size:clamp(32px,4.6vw,48px);line-height:1.15}
+h2{line-height:1.2}
+.statement h2{font-size:clamp(30px,4.4vw,52px);line-height:1.15}
+.brand{font-weight:600}
+.nav a{font-weight:700}
+.btn{font-weight:700;border-radius:999px}
+.btn-primary,.band .btn-primary{background:#DCCBF7;color:#2A1F45;border-color:#DCCBF7}
+.btn-primary:hover{background:#E8DCFA}
+.btn-ghost{border-color:rgba(255,255,255,.75)}
+.hero2-img:before{background:linear-gradient(90deg,var(--bg) 0%,rgba(69,57,107,0) 35%)}
+@media (max-width:860px){.hero2-img:before{background:linear-gradient(0deg,var(--bg) 0%,rgba(69,57,107,0) 40%)}}
+.band{background:#3A2F5C}
+footer{background:#352A55}
+.article{color:#F6F2FB}
+.nav a:hover,.nav a[aria-current=page]{text-decoration-color:#DCCBF7}
+.photo-band::after{background:linear-gradient(to top,rgba(42,31,69,.8),rgba(42,31,69,0))}
+.photo-band figcaption{font-family:"Lora",Georgia,serif!important;font-weight:600}
+.btn{transition:background-color .15s ease,color .15s ease,border-color .15s ease,transform .15s ease}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);border-color:#fff;color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#EDE3FC;border-color:#EDE3FC}
+.btn:active{transform:translateY(1px)}
+#tool .btn-ghost:hover{background:rgba(255,255,255,.14)!important}
+/* tool card icons */
+.tool-ic{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:14px;background:rgba(220,203,247,.16);color:#DCCBF7;margin-bottom:14px}
+a.card{transition:transform .15s ease,border-color .15s ease,background-color .15s ease}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:#DCCBF7;background:#5E5188}
